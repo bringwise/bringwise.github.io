@@ -95,7 +95,7 @@
     "stumbling-happiness": {"color": "teal", "art": "stumbling-happiness.webp", "hook": "She pictures golden lakes.", "sub": "What will she really get?", "hook_m": "He pictures calm water.", "sub_m": "What will he really get?"},
     "supercommunicators": {"color": "blue", "art": "supercommunicators.webp", "hook": "“I wanted to disappear.”", "sub": "Why doesn't the fix help?", "hook_m": "“Drove Dad to chemo in that.”", "sub_m": "Why won't the math help?"},
     "talk": {"color": "teal", "art": "talk.webp", "hook": "“I'll just be natural.”", "sub": "Then: not one word.", "hook_m": "“Don't overthink it.”", "sub_m": "Then his mind goes blank."},
-    "talk-to-anyone": {"color": "blue", "art": "talk-to-anyone.webp", "hook": "“Sorry, have we met?”", "sub": "They talked five minutes ago.", "hook_m": "He grins at every salesperson.", "sub_m": "Why does she watch the door?"},
+    "talk-to-anyone": {"color": "blue", "art": "talk-to-anyone.webp", "hook": "“Sorry, have we met?”", "sub": "They already talked tonight.", "hook_m": "He grins at every salesperson.", "sub_m": "Why does she watch the door?"},
     "talk-to-someone": {"color": "pink", "art": "talk-to-someone.webp", "hook": "She's mad at the printer.", "sub": "Is it really the printer?", "hook_m": "He's mad at the printer.", "sub_m": "Is it really the printer?"},
     "talking-to-strangers": {"color": "plum", "art": "talking-to-strangers.webp", "hook": "A smile. A good cause.", "sub": "Should she have checked?", "hook_m": "A grin. A youth team.", "sub_m": "Should he have checked?"},
     "telling-lies": {"color": "teal", "art": "telling-lies.webp", "hook": "“Runs like a dream.”", "sub": "What is he leaving out?", "hook_m": "“Barely ridden.”", "sub_m": "What is the seller hiding?"},
